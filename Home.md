@@ -6,4 +6,4 @@ Maybe it's useful, maybe it's not.  Either way, it's a learning thingy for someb
 
 It'll generate fun graphs (and web-indexes)  like this:
 
-![7th-order polynomial curve-fit for the data 2013-01-01  through 2014-04-09](http://i.imgur.com/XJkLQmp.png)
+![7th-order polynomial curve-fit for the data 2013-01-01  through 2015-01-11](http://i.imgur.com/K6Wd8N3.png)
